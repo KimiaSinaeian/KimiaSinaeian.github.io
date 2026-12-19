@@ -3,7 +3,6 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="editorial-nav" aria-label="Primary navigation">
-        <a class="editorial-nav__brand{% if page.url == '/' or page.url == '/index.html' %} selected{% endif %}" href="{{ base_path }}/">{{ site.title }}</a>
         <button class="editorial-nav__toggle" type="button" aria-controls="editorial-nav-links" aria-label="Open navigation" aria-expanded="false"><span></span></button>
         <ul id="editorial-nav-links" class="editorial-nav__links">
           {% for link in site.data.navigation.main %}
