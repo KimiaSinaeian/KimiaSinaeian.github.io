@@ -1,6 +1,7 @@
 ---
 layout: archive
 title: "CV"
+hide_page_title: true
 permalink: /cv/
 author_profile: true
 redirect_from:
