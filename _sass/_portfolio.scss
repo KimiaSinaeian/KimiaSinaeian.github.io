@@ -209,6 +209,8 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 /* Carry the editorial system into CV, publications, and detail pages. */
 .editorial-site:not(.portfolio-home) { padding-top: 0 !important; }
 .editorial-site:not(.portfolio-home) #main { max-width: 1040px; margin-top: 0; padding: 3.5rem 32px 5rem; }
+.editorial-site:not(.portfolio-home) #main.compact-archive,
+.editorial-site:not(.portfolio-home) #main.gallery-page { padding-top: 1.5rem; }
 .editorial-site:not(.portfolio-home) .sidebar { display: none; }
 .editorial-site:not(.portfolio-home) .archive,
 .editorial-site:not(.portfolio-home) .page { width: 100%; max-width: 880px; margin: 0 auto; padding: 0; float: none; }
@@ -222,11 +224,11 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 
 /* Gallery */
 #main.gallery-page { max-width: 1240px; margin: 0 auto; padding: clamp(3.5rem, 6vw, 5.5rem) 32px 5rem; }
-.gallery-intro { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); padding-bottom: clamp(3rem, 5vw, 4.5rem); border-bottom: 1px solid $line; }
+.gallery-intro { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); padding-bottom: 1.25rem; border-bottom: 1px solid $line; }
 .gallery-intro__label { margin: .2rem 0 0; color: $indigo; font-size: .66rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
-.gallery-intro__copy h1 { margin: 0 0 1rem; color: #000000; font-size: calc(clamp(3.2rem, 6vw, 5.4rem) - 4pt); line-height: .95; letter-spacing: -.045em; }
-.gallery-intro__copy > p:last-child { max-width: 700px; margin: 0; font-size: 1rem; line-height: 1.75; }
+.gallery-intro__copy > .eyebrow { margin-bottom: 0; }
 .gallery-section { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); padding: clamp(3rem, 5vw, 4.5rem) 0; border-bottom: 1px solid $line; }
+.gallery-intro + .gallery-section { padding-top: 1.5rem; }
 .gallery-section--last { border-bottom: 0; padding-bottom: 0; }
 .gallery-section__heading p { margin: 0 0 .7rem; color: $orange; font-size: .66rem; font-weight: 750; letter-spacing: .14em; }
 .gallery-section__heading h2 { position: sticky; top: 110px; margin: 0; color: $indigo; font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; font-size: .72rem; font-weight: 750; letter-spacing: .1em; line-height: 1.45; text-transform: uppercase; }
@@ -246,7 +248,6 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 .gallery-card figcaption small { flex: 0 0 auto; color: $indigo; font-size: .6rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase; }
 
 html[data-theme="dark"] .editorial-site .gallery-intro__label,
-html[data-theme="dark"] .editorial-site .gallery-intro__copy h1,
 html[data-theme="dark"] .editorial-site .gallery-section__heading h2 { color: $ice; }
 html[data-theme="dark"] .editorial-site .gallery-card { background: #171b31; border-color: rgba(171,217,233,.22); }
 html[data-theme="dark"] .editorial-site .gallery-card figcaption { color: #f8f7e7; }
@@ -309,8 +310,7 @@ html[data-theme="dark"] .editorial-site .portfolio-footer { background: #111527;
   #main.gallery-page { padding: 3rem 22px 4rem; }
   .gallery-intro,
   .gallery-section { grid-template-columns: 1fr; gap: 1.4rem; }
-  .gallery-intro { padding-bottom: 3rem; }
-  .gallery-intro__copy h1 { font-size: calc(clamp(2.8rem, 15vw, 4rem) - 4pt); }
+  .gallery-intro { gap: .75rem; }
   .gallery-section { padding: 3rem 0; }
   .gallery-section__heading h2 { position: static; }
   .gallery-grid--spotlight,

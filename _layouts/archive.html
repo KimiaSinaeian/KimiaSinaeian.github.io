@@ -12,12 +12,12 @@ layout: default
   {% endunless %}
 {% endif %}
 
-<div id="main" role="main">
+<div id="main" role="main"{% if page.hide_page_title %} class="compact-archive"{% endif %}>
   {% include sidebar.html %}
 
   <div class="archive">
     {% unless page.header.overlay_color or page.header.overlay_image %}
-      <h1 class="page__title">{{ page.title }}</h1>
+      <h1 class="page__title{% if page.hide_page_title %} visually-hidden{% endif %}">{{ page.title }}</h1>
     {% endunless %}
     {{ content }}
   </div>
