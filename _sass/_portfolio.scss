@@ -1,11 +1,11 @@
 /* Editorial portfolio theme */
-$indigo: #313695;
+$indigo: #344feb;
 $ice: #abd9e9;
 $cream: #ffffbf;
 $orange: #fdae61;
 $ink: #171a38;
 $paper: #ffffff;
-$line: rgba(49, 54, 149, .18);
+$line: rgba($indigo, .18);
 $label-font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 $title-font: "Calibri", "Arial", sans-serif;
 $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
@@ -133,7 +133,7 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 }
 
 .portfolio-hero__copy { position: relative; z-index: 1; width: min(570px, 55%); }
-.eyebrow { margin: 0 0 1.25rem; font-size: .69rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.eyebrow { margin: 0 0 1.25rem; font-size: .875rem; font-weight: 700; letter-spacing: .03em; }
 .eyebrow--blue { color: $indigo; }
 .portfolio-hero h1 { margin: 0 0 1rem; color: white; font-size: calc(clamp(3.4rem, 5.5vw, 5rem) - 4pt); line-height: .92; letter-spacing: -.04em; }
 .portfolio-hero h1 span { color: white; font-style: normal; font-weight: 700; }
@@ -143,12 +143,14 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 .hero-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 1rem; border: 1px solid transparent; border-radius: 999px; padding: .82rem 1.15rem; text-decoration: none !important; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; transition: transform .2s ease, background-color .2s ease; }
 .button:hover { transform: translateY(-2px); }
-.button--primary { background: $orange; color: $indigo !important; }
+.button--primary { background: $orange; color: $ink !important; }
 .button--quiet { border-color: rgba(255,255,255,.5); color: white !important; }
 .button--light { background: $cream; color: $indigo !important; }
 .editorial-section { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); max-width: 1240px; margin: 0 auto; padding: clamp(3.5rem, 6vw, 5.5rem) 32px; scroll-margin-top: 76px; }
 .editorial-section--tint { max-width: none; padding-right: max(32px, calc((100vw - 1180px) / 2)); padding-left: max(32px, calc((100vw - 1180px) / 2)); background: var(--paper); }
 .editorial-section--deep { max-width: none; padding-right: max(32px, calc((100vw - 1180px) / 2)); padding-left: max(32px, calc((100vw - 1180px) / 2)); background: $indigo; color: white; }
+#about { padding-bottom: clamp(1.25rem, 2vw, 2rem); }
+#research { padding-top: clamp(1.25rem, 2vw, 2rem); }
 .section-label p,
 .section-label .section-label__title { position: sticky; top: 105px; margin: .1rem 0; color: $indigo; font-family: $label-font; font-size: .66rem; font-weight: 750; line-height: 1.5; letter-spacing: .16em; text-transform: uppercase; }
 .editorial-section--deep .section-label p { color: $ice; }
@@ -164,10 +166,10 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 .about-copy p { margin-top: 0; font-size: 1rem; line-height: 1.8; }
 .about-links { display: flex; flex-wrap: wrap; gap: 1.2rem; margin-top: 2rem; }
 .about-links a, .text-link, .browse-link { color: $indigo; font-size: .72rem; font-weight: 750; letter-spacing: .08em; text-decoration: none; text-transform: uppercase; }
-.about-links a:hover, .text-link:hover, .browse-link:hover { color: #1f236f; text-decoration: underline; text-underline-offset: 4px; }
+.about-links a:hover, .text-link:hover, .browse-link:hover { color: darken($indigo, 15%); text-decoration: underline; text-underline-offset: 4px; }
 
 .research-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
-.research-card { min-height: 0; padding: 1.4rem; border: 1px solid $line; border-radius: 14px; display: flex; flex-direction: column; color: $indigo; font-family: $label-font; font-weight: 400; }
+.research-card { min-height: 0; padding: 1.4rem; border: 1px solid $line; border-radius: 14px; display: flex; flex-direction: column; color: $ink; font-family: $label-font; font-weight: 400; }
 .editorial-site .research-card h3 { font-family: $body-font; font-weight: 300; }
 .research-card--ice,
 .research-card--protein,
@@ -178,14 +180,14 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 
 .publication-feature { padding: 2rem 0; border-top: 1px solid $line; border-bottom: 1px solid $line; }
 .publication-feature__meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; color: $indigo; font-size: .68rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
-.publication-badge { display: inline-block; padding: .2rem .65rem; border: 1px solid var(--line); border-radius: 999px; background: #c6dbef; color: $indigo; font-family: $label-font; font-size: .875rem; font-weight: 600; line-height: 1.3; letter-spacing: normal; text-transform: none; white-space: nowrap; }
+.publication-badge { display: inline-block; padding: .2rem .65rem; border: 1px solid var(--line); border-radius: 999px; background: #c6dbef; color: $ink; font-family: $label-font; font-size: .875rem; font-weight: 600; line-height: 1.3; letter-spacing: normal; text-transform: none; white-space: nowrap; }
 .publication-feature h3 { max-width: 840px; margin: 1.6rem 0 .8rem; font-size: calc(clamp(1.65rem, 3.1vw, 2.8rem) - 8pt); line-height: 1.1; }
 .publication-feature > p { max-width: 720px; line-height: 1.7; }
 .browse-link { display: inline-block; margin-top: 2rem; }
 
 .experience-list { margin: .5rem 0 2.5rem; border-top: 1px solid var(--line); }
 .experience-list > div { display: grid; grid-template-columns: 210px 1fr; gap: 2rem; padding: 1.3rem 0; border-bottom: 1px solid var(--line); }
-.experience-list span { color: $indigo; font-size: .7rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.experience-list span { color: $indigo; font-size: .875rem; font-weight: 700; letter-spacing: .03em; }
 .experience-list p { margin: 0; color: var(--ink); font-size: .9rem; }
 
 .contact-section { padding-bottom: clamp(4rem, 7vw, 6rem); }
