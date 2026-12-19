@@ -78,11 +78,13 @@ layout: compress
         <div class="section-label"><h2 class="section-label__title" id="publications-title">Publication</h2></div>
         <div class="section-content">
           <p class="eyebrow eyebrow--blue">Selected work</p>
-          {% assign featured_publication = site.publications | first %}
+          {% assign journal_publications = site.publications | where: "category", "manuscripts" | sort: "date" %}
+          {% assign featured_publication = journal_publications | last %}
           <article class="publication-feature">
             <div class="publication-feature__meta">
-              <span>2025</span>
+              <span>{{ featured_publication.date | date: "%Y" }}</span>
               <span>{{ featured_publication.venue }}</span>
+              {% if featured_publication.editors_pick %}<span class="publication-badge">Editor’s Pick</span>{% endif %}
             </div>
             <h3>{{ featured_publication.title }}</h3>
             <p>{{ featured_publication.excerpt }}</p>
