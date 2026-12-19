@@ -149,9 +149,11 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 .editorial-section--tint { max-width: none; padding-right: max(32px, calc((100vw - 1180px) / 2)); padding-left: max(32px, calc((100vw - 1180px) / 2)); background: var(--paper); }
 .editorial-section--deep { max-width: none; padding-right: max(32px, calc((100vw - 1180px) / 2)); padding-left: max(32px, calc((100vw - 1180px) / 2)); background: $indigo; color: white; }
 #about,
-#publications { padding-bottom: clamp(1.25rem, 2vw, 2rem); }
+#publications,
+#gallery-preview { padding-bottom: clamp(1.25rem, 2vw, 2rem); }
 #research,
-#work { padding-top: clamp(1.25rem, 2vw, 2rem); }
+#work,
+#contact { padding-top: clamp(1.25rem, 2vw, 2rem); }
 .section-label p,
 .section-label .section-label__title { position: sticky; top: 105px; margin: .1rem 0; color: #303c8a; font-family: $label-font; font-size: calc(.66rem + 4pt); font-weight: 750; line-height: 1.5; letter-spacing: .1em; text-transform: uppercase; }
 .editorial-section--deep .section-label p { color: $ice; }
@@ -222,7 +224,7 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 #main.gallery-page { max-width: 1240px; margin: 0 auto; padding: clamp(3.5rem, 6vw, 5.5rem) 32px 5rem; }
 .gallery-intro { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); padding-bottom: clamp(3rem, 5vw, 4.5rem); border-bottom: 1px solid $line; }
 .gallery-intro__label { margin: .2rem 0 0; color: $indigo; font-size: .66rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
-.gallery-intro__copy h1 { margin: 0 0 1rem; color: $indigo; font-size: calc(clamp(3.2rem, 6vw, 5.4rem) - 4pt); line-height: .95; letter-spacing: -.045em; }
+.gallery-intro__copy h1 { margin: 0 0 1rem; color: #000000; font-size: calc(clamp(3.2rem, 6vw, 5.4rem) - 4pt); line-height: .95; letter-spacing: -.045em; }
 .gallery-intro__copy > p:last-child { max-width: 700px; margin: 0; font-size: 1rem; line-height: 1.75; }
 .gallery-section { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: clamp(2rem, 4vw, 4rem); padding: clamp(3rem, 5vw, 4.5rem) 0; border-bottom: 1px solid $line; }
 .gallery-section--last { border-bottom: 0; padding-bottom: 0; }
