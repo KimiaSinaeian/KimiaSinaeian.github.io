@@ -238,11 +238,13 @@ $body-font: "Lato", "Calibri Light", "Calibri", "Arial", sans-serif;
 .gallery-grid--spotlight { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .gallery-grid--events,
 .gallery-grid--community { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.gallery-grid--water { max-width: 450px; }
 .gallery-card { min-width: 0; margin: 0; overflow: hidden; border: 1px solid $line; border-radius: 14px; background: white; }
 .gallery-card--wide { grid-column: 1 / -1; }
 .gallery-card__image { display: block; overflow: hidden; background: rgba(171, 217, 233, .18); }
 .gallery-card__image img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; transition: transform .35s ease; }
 .gallery-card--square .gallery-card__image img { aspect-ratio: 1 / 1; }
+.gallery-grid--water .gallery-card__image img { aspect-ratio: auto; }
 .gallery-card__image:hover img,
 .gallery-card__image:focus-visible img { transform: scale(1.025); }
 .gallery-card__image:focus-visible { outline: 3px solid $orange; outline-offset: -3px; }
