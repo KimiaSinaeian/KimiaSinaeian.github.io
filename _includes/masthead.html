@@ -3,6 +3,9 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="editorial-nav" aria-label="Primary navigation">
+        <a class="editorial-nav__logo" href="{{ base_path }}/" aria-label="Kimia Sinaeian home">
+          <img src="{{ base_path }}/images/drawing-logo.png" alt="" width="48" height="48">
+        </a>
         <button class="editorial-nav__toggle" type="button" aria-controls="editorial-nav-links" aria-label="Open navigation" aria-expanded="false"><span></span></button>
         <ul id="editorial-nav-links" class="editorial-nav__links">
           {% for link in site.data.navigation.main %}
